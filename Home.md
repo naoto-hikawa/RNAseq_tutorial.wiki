@@ -4,8 +4,15 @@
 
 ### 2. Installing softwares
 
-### 3. Fasta, FastQ to read count
+### 3. Software and pre alignment setups
 
-### 4. Readcount downstream analysis
+### 4. Trimming and quality checks
+
+### 5. Alignment with STAR
+
+### 6. Obtaining read count from alignment
+
+
+
 
 
