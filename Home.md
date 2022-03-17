@@ -12,7 +12,7 @@
 
 ### 6. Obtaining read count from alignment
 
-
+### 7. Using Python for batch processing
 
 
 
