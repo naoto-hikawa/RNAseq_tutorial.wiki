@@ -15,4 +15,4 @@
 ### 7. Using Python for batch processing
 
 
-
+### 8. Simple DEG analysis
