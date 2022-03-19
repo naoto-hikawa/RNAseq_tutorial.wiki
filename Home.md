@@ -1,6 +1,6 @@
 # Welcome to the RNA sequence alignment tutorial!
 
-### 1. Environment setups
+### 1. [Environment setups](https://github.com/naoto-hikawa/RNAseq_tutorial/wiki/1.-Environment-setups)
 
 ### 2. Installing softwares
 
