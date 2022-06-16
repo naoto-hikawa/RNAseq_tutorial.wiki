@@ -15,3 +15,5 @@
 ### 7. [Using Python for batch processing](https://github.com/naoto-hikawa/RNAseq_tutorial/wiki/7.-Using-Python-for-batch-processing)
 
 ### 8. [Simple DEG analysis](https://github.com/naoto-hikawa/RNAseq_tutorial/wiki/8.-Simple-DEG-analysis)
+
+### 9. [Extras](https://github.com/naoto-hikawa/RNAseq_tutorial/wiki/9.-Extras)
